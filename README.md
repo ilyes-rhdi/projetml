@@ -2,7 +2,6 @@
 
 Ce dépôt est le point de départ du nouveau thème de recherche. Le thème et la question seront fixés avant de commencer une nouvelle implémentation. La dernière confirmation de l’ancien thème est conservée dans `results/`.
 
-Le projet complet de stacking local a été transféré dans un dépôt séparé : [projetml-local-stacking-archive](https://github.com/ilyes-rhdi/projetml-local-stacking-archive) (privé). Il contient son historique, son code, ses tests, ses rapports et tous ses résultats bruts.
 
 ## Structure
 
